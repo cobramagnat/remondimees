@@ -1,0 +1,2 @@
+# Architectural Concrete
+Palette: graphite #222522, limestone #F5F3EE, concrete #E4E1D9, sage #A5A99A, oxide #A05A3D. Archivo display, Instrument Sans text. Editorial 12-column asymmetric gallery. Motion: hero mask, section reveal, magnetic CTA, reduced-motion support. Illustrative stock images must be replaced with authorized project photography before production.
