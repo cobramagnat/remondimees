@@ -1,0 +1,2 @@
+# Product
+Web sales prototype for Remondimees. Static HTML chosen for portability and Netlify deployment. Service categories and copy are proposed, not independently verified. Form is demo-only; no submissions. Real company details and project photography require confirmation.
